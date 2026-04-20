@@ -1,0 +1,29 @@
+# BINORYX Marketplace Code Owners
+
+# Core infrastructure & configuration
+infra/ @backend-team
+Dockerfile* @backend-team
+docker-compose.yml @backend-team
+requirements.txt @backend-team
+package.json @backend-team
+
+# Backend API
+backend/app/core/ @backend-team
+backend/app/api/ @backend-team
+backend/app/models.py @backend-team
+backend/app/schemas.py @backend-team
+
+# Frontend
+frontend/ @frontend-team
+
+# DevOps & Deployment
+.github/ @devops-team
+infra/k8s/ @devops-team
+
+# Documentation
+docs/ @product-owner
+*.md @product-owner
+
+# Security
+*.env* @security-team
+backend/app/core/security.py @security-team
